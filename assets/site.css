@@ -127,7 +127,7 @@ h1 {
 }
 .hero p { margin-top: 20px; font-size: clamp(19px, 2.1vw, 22px); max-width: 34ch; color: var(--secondary); }
 .hero strong { color: var(--text); }
-.hero img { aspect-ratio: 3/4; object-position: 42% top; filter: grayscale(1); }
+.hero img { aspect-ratio: 3/4; object-position: center top; filter: grayscale(1); }
 .hero figcaption { justify-content: flex-end; }
 .profiles, .tags { display: flex; flex-wrap: wrap; }
 .stats {
@@ -263,7 +263,7 @@ address h3:not(:first-child) { margin-top: 20px; }
   header:has(#menu[hidden]) { position: static; }
   .bar:has(#menu[hidden]) { flex-wrap: wrap; }
   .split, .grid, #news li { grid-template-columns: minmax(0, 1fr); }
-  .hero figure { order: -1; }
+  .hero figure { order: -1; justify-self: center; }
   .hero img { aspect-ratio: 1; max-height: 600px; }
   .hero p { max-width: 50ch; }
   .stats { grid-template-columns: repeat(3, 1fr); gap: 22px 12px; }
